@@ -47,7 +47,7 @@ def keep_alive():
 # --- Configuration FROM .env FILE ---
 # --- CONFIGURATION (NORMAL / NO ENV) ---
 
-bot_token = 8288760432:AAHFd8VLxeAoc94EKzCMK_8bB16SXb3ik-0
+bot_token = '8288760432:AAHFd8VLxeAoc94EKzCMK_8bB16SXb3ik-0'
 OWNER_ID = 7895960632                               # OWNER USER ID
 ADMIN_ID = 7895960632                                   # ADMIN USER ID
 YOUR_USERNAME = "OWNER_BHAI_10"                                # OWNER USERNAME (without @)
